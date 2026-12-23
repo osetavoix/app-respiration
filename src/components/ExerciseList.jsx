@@ -1,7 +1,8 @@
 import { EXERCISES, CATEGORIES } from '../data/exercises.js';
 import { MEDITATIONS } from '../data/meditations.js';
+import { estOuvert } from '../lib/acces.js';
 
-export default function ExerciseList({ category, onSelect, onBack }) {
+export default function ExerciseList({ category, onSelect, onBack, aAcces }) {
   const cat = CATEGORIES.find((c) => c.id === category) || CATEGORIES[0];
   const items =
     cat.kind === 'video'
@@ -55,7 +56,13 @@ export default function ExerciseList({ category, onSelect, onBack }) {
               />
               <div className="relative">
                 <div className="flex items-baseline justify-between gap-3">
-                  <h3 className="text-xl font-medium text-cream">{ex.name}</h3>
+                  <h3 className="text-xl font-medium text-cream">
+                    {!estOuvert(ex.id, aAcces) && <span aria-label="verrouillé">🔒 </span>}
+                    {ex.name}
+                    {!aAcces && estOuvert(ex.id, aAcces) && (
+                      <span className="ml-2 align-middle text-xs uppercase tracking-widest text-amber-300">avant-goût offert</span>
+                    )}
+                  </h3>
                   {ex.short && (
                     <span
                       className="shrink-0 text-xs uppercase tracking-widest"

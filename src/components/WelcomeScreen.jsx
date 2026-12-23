@@ -14,10 +14,10 @@ export default function WelcomeScreen({ onSelectCategory, todaySec, streak }) {
           respiration »). Placé SOUS la rangée des boutons fixes en haut à
           droite, sinon les deux se chevauchent sur un écran de téléphone. */}
       <a
-        href="https://lucasfanchon.com/mon-espace-colimao"
+        href="https://ecole.osetavoix.ca/"
         className="mb-8 self-start rounded-full bg-night-light/70 px-4 py-2 text-sm text-cream/80 transition hover:bg-night-light"
       >
-        ← Mon espace COLIMAO
+        ← Mon espace Ose Ta Voix
       </a>
 
       <header className="mb-10 text-center">
