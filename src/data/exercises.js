@@ -59,11 +59,11 @@ const RESPIRATION_CHANTEUR = [
   ...repete(3,
     { type: 'inhale', duration: 4, label: 'Inspire par le bas : tes mains s’écartent tout autour' },
     { type: 'exhale', duration: 8, label: 'Expire sur sss' }),
-  { type: 'intro', duration: 9, label: 'Imagine un ascenseur fin et large. À l’inspire, il descend jusqu’au bassin.' },
+  { type: 'intro', duration: 9, label: 'Imagine un ascenseur dans ton corps. À l’inspire, il descend jusqu’au bassin.' },
   ...repete(3,
     { type: 'inhale', duration: 4, label: 'L’ascenseur descend' },
     { type: 'exhale', duration: 8, label: 'Sss… et observe sous tes mains' }),
-  { type: 'intro', duration: 10, label: 'L’ascenseur magique : à l’expire aussi, il continue de descendre.' },
+  { type: 'intro', duration: 10, label: 'Maintenant, à l’expire aussi, l’ascenseur continue de descendre.' },
   ...repete(3,
     { type: 'inhale', duration: 4, label: 'L’ascenseur descend' },
     { type: 'exhale', duration: 10, label: 'Sss… il continue de descendre' }),
@@ -88,7 +88,7 @@ export const EXERCISES = [
     short: 'Pince · Ascenseur · Sss sur 10 temps',
     category: 'vocale',
     description:
-      "Le parcours guidé de la formation, pas à pas. Les mains en pince sous les côtes, tu sens le souffle s'ouvrir tout autour de la taille. Puis l'ascenseur qui descend à l'inspire, et qui continue de descendre à l'expire. Pour finir, tout ensemble sur dix temps. Environ 5 minutes. À refaire chaque jour : c'est l'exercice très simple qui donne les meilleurs résultats.",
+      "Le parcours guidé de la formation, pas à pas. Les mains en pince sous les côtes, tu sens le souffle s'ouvrir tout autour de la taille. Puis tu imagines un ascenseur qui descend à l'inspire, et qui continue de descendre à l'expire. Pour finir, tout ensemble sur dix temps. Environ 5 minutes. À refaire chaque jour : c'est l'exercice très simple qui donne les meilleurs résultats.",
     color: 'from-sky-400 to-indigo-600',
     accent: '#7dd3fc',
     defaultDuration: RESPIRATION_CHANTEUR.reduce((s, p) => s + p.duration, 0),
@@ -169,7 +169,7 @@ export const EXERCISES = [
   {
     id: 'ascenseur',
     name: 'Le soutien du souffle',
-    short: 'L’ascenseur magique, en expire longue',
+    short: 'L’ascenseur qui descend, en expire longue',
     category: 'vocale',
     description:
       "Quand j'inspire, l'ascenseur intérieur descend. Quand j'expire, il continue à descendre — je garde les côtes ouvertes pendant que l'air sort. Le mouvement intérieur est descendant en permanence. Travaille le soutien de la voix. Plus l'expire est long, plus le soutien est challengé.",

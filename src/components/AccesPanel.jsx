@@ -43,7 +43,7 @@ export default function AccesPanel({ email, aAcces, onClose }) {
             <p className="mt-3 text-base text-cream/80">Connecté(e) avec {email}.</p>
             {!aAcces && (
               <p className="mt-3 text-base text-cream/80">
-                Cette adresse n'a pas encore l'appli complète. « La respiration du chanteur » t'est offerte.
+                Cette adresse n'a pas encore l'appli complète. Tu as un exercice de respiration offert.
                 L'appli complète est offerte au Cercle et dans le pack « Les 3 essentiels du chant ».
               </p>
             )}
