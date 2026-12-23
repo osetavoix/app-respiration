@@ -60,7 +60,7 @@ export default function ExerciseList({ category, onSelect, onBack, aAcces }) {
                     {!estOuvert(ex.id, aAcces) && <span aria-label="verrouillé">🔒 </span>}
                     {ex.name}
                     {!aAcces && estOuvert(ex.id, aAcces) && (
-                      <span className="ml-2 align-middle text-xs uppercase tracking-widest text-amber-300">avant-goût offert</span>
+                      <span className="mt-2 block w-fit whitespace-nowrap rounded-full bg-amber-300/15 px-3 py-1 text-xs uppercase tracking-widest text-amber-300">accès offert</span>
                     )}
                   </h3>
                   {ex.short && (

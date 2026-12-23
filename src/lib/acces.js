@@ -22,7 +22,7 @@ export const supabase = URL && ANON
 export const APPLI = 'respiration';
 
 // Exercices ouverts à tout le monde (avant-goût).
-export const AVANT_GOUT = ['ascenseur'];
+export const AVANT_GOUT = ['respiration-chanteur'];
 
 export function estOuvert(exerciseId, aAcces) {
   return aAcces || AVANT_GOUT.includes(exerciseId);

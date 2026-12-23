@@ -210,7 +210,9 @@ export default function SessionScreen({ exercise, onExit, onSessionEnd }) {
             )}
             {exercise.fixedDuration && (
               <div className="text-center text-xs uppercase tracking-widest text-cream/50">
-                Rituel court — ~{Math.round(duration)} sec
+                {duration >= 90
+                  ? `Parcours guidé — environ ${Math.round(duration / 60)} min`
+                  : `Rituel court — ~${Math.round(duration)} sec`}
               </div>
             )}
 
