@@ -44,8 +44,18 @@ export default function AccesPanel({ email, aAcces, onClose }) {
             {!aAcces && (
               <p className="mt-3 text-base text-cream/80">
                 Cette adresse n'a pas encore l'appli complète. Tu as un exercice de respiration offert.
-                L'appli complète est offerte au Cercle et dans le pack « Les 3 essentiels du chant ».
+                Cette section est incluse dans le Groupe Ose Ta Voix, l'abonnement au Cercle et le pack « Les 3 essentiels du chant ».
               </p>
+            )}
+            {!aAcces && (
+              <a
+                href="https://lucasfanchon.com/formations/groupe-ose-ta-voix/"
+                target="_blank"
+                rel="noopener"
+                className="mt-5 block w-full rounded-full bg-amber-400 px-4 py-3 text-center text-base font-medium text-night hover:bg-amber-300"
+              >
+                Découvrir le Groupe Ose Ta Voix
+              </a>
             )}
             <button
               type="button"

@@ -196,7 +196,7 @@ export const EXERCISES = [
     short: 'Air vers son',
     category: 'vocale',
     description:
-      "Inspire silencieuse et rapide, comme entre deux phrases en concert. Expire long et tenu avec une direction, sans crisper la mâchoire. Sur **un seul et même flux d'air**, tu commences en air et tu glisses vers le son sans rupture : sss → zzz, ou fff → vvv, ou shshsh → ggg. Pas deux souffles, pas de coupure : un seul souffle, qui change de couleur à mi-chemin. C'est le même air qui devient son.",
+      "Inspire silencieuse et rapide, comme entre deux phrases en concert. Expire long et tenu avec une direction, sans crisper la mâchoire. Sur un seul et même flux d'air, tu commences en air et tu glisses vers le son sans rupture : sss → zzz, ou fff → vvv, ou shshsh → ggg. Pas deux souffles, pas de coupure : un seul souffle, qui change de couleur à mi-chemin. C'est le même air qui devient son.",
     color: 'from-rose-400 to-pink-600',
     accent: '#fb7185',
     defaultDuration: 5 * 60,
@@ -288,7 +288,7 @@ export const EXERCISES = [
     short: 'Flot continu sans pause',
     category: 'meditative',
     description:
-      "Inspire active par la bouche, expire passif et relâché. **Zéro pause** entre l'expire et l'inspire suivant — un flot continu, comme une rivière qui ne s'arrête jamais. Le souffle se connecte sur lui-même. Active fortement le relâchement nerveux. Sensations normales : picotements (mains, visage), tremblements, chaleur — c'est le système qui se déverrouille. Si trop intense, ralentis. À pratiquer assis ou allongé.",
+      "Inspire active par la bouche, expire passif et relâché. Zéro pause entre l'expire et l'inspire suivant — un flot continu, comme une rivière qui ne s'arrête jamais. Le souffle se connecte sur lui-même. Active fortement le relâchement nerveux. Sensations normales : picotements (mains, visage), tremblements, chaleur — c'est le système qui se déverrouille. Si trop intense, ralentis. À pratiquer assis ou allongé.",
     color: 'from-teal-400 to-cyan-600',
     accent: '#5eead4',
     defaultDuration: 5 * 60,
